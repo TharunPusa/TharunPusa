@@ -1,19 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg width="600" height="625" viewBox="0 0 600 625" xmlns="http://www.w3.org/2000/svg">
+<svg xmlns="http://www.w3.org/2000/svg" font-family="ConsolasFallback,Consolas,monospace" width="985px" height="650px" font-size="14px">
+<style>
+@font-face {
+src: local('Consolas'), local('Consolas Bold');
+font-family: 'ConsolasFallback';
+font-display: swap;
+-webkit-size-adjust: 109%;
+size-adjust: 109%;
+}
+.key {fill:#ffa657;} .value {fill:#a5d6ff;} .green {fill:#3fb950;}
+.red {fill:#f85149;} .cc {fill:#616e7f;} text,tspan {white-space:pre;}
+</style>
 
-<rect width="600" height="625" rx="10" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
-
-<circle cx="24" cy="24" r="6" fill="#ff5f56"/>
-
-<circle cx="44" cy="24" r="6" fill="#ffbd2e"/>
-
-<circle cx="64" cy="24" r="6" fill="#27c93f"/>
-
-<text x="300" y="29" font-family="Menlo, Consolas, monospace" font-size="12" fill="#8b949e" text-anchor="middle">~/profile-readme</text>
-
-<text x="24" y="60" font-family="Menlo, Consolas, monospace" font-size="14" fill="#3fb950">$ whoami</text>
-
-<text x="24" y="80" font-family="Menlo, Consolas, monospace" font-size="14" fill="#c9d1d9">Your Name — Software Developer</text>
+<rect x="1" y="1" width="983px" height="648px" fill="#0d1117" stroke="#30363d" stroke-width="1" rx="15"/>
 
 <text x="24" y="100" font-family="Menlo, Consolas, monospace" font-size="9" fill="#79c0ff" xml:space="preserve">
 
