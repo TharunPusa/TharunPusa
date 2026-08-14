@@ -114,25 +114,12 @@ size-adjust: 109%;
 </text>
 
 <text x="460" y="478" font-size="16" class="white">
-  <tspan class="green">$ experience --highlights</tspan>
-</text>
-<text x="460" y="504" font-size="13">
-  <tspan class="cc">. </tspan><tspan class="value">AI image verification · ~99% faster</tspan>
-</text>
-<text x="460" y="525" font-size="13">
-  <tspan class="cc">. </tspan><tspan class="value">Invoice processing · ~99.7% faster</tspan>
-</text>
-<text x="460" y="546" font-size="13">
-  <tspan class="cc">. </tspan><tspan class="value">6L+ retailers · 5K+ distributors enabled</tspan>
-</text>
-
-<text x="460" y="580" font-size="16" class="white">
   <tspan class="green">$ contact</tspan>
 </text>
-<text x="460" y="604" font-size="13">
+<text x="460" y="504" font-size="13">
   <tspan class="key">email</tspan><tspan class="cc"> ......... </tspan><tspan class="value">tharunkumarpusa1997@gmail.com</tspan>
 </text>
-<text x="460" y="625" font-size="13">
+<text x="460" y="525" font-size="13">
   <tspan class="key">linkedin</tspan><tspan class="cc"> ...... </tspan><tspan class="value">Tharunkumarpusa</tspan>
 </text>
 </svg>
