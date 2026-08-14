@@ -82,7 +82,7 @@ size-adjust: 109%;
   <tspan class="cc">. </tspan><tspan class="key">Specialty</tspan><tspan class="cc"> ............. </tspan><tspan class="value">Backend Engineering</tspan>
 </text>
 <text x="460" y="232" font-size="14">
-  <tspan class="cc">. </tspan><tspan class="key">Architecture</tspan><tspan class="cc"> ........ </tspan><tspan class="value">Microservices</tspan>
+  <tspan class="cc">. </tspan><tspan class="key">Architecture</tspan><tspan class="cc"> .......... </tspan><tspan class="value">Microservices</tspan>
 </text>
 <text x="460" y="254" font-size="14">
   <tspan class="cc">. </tspan><tspan class="key">Cloud</tspan><tspan class="cc"> ................ </tspan><tspan class="value">Google Cloud Platform</tspan>
