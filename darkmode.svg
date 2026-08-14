@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" font-family="ConsolasFallback,Consolas,monospace" width="985px" height="650px" font-size="14px">
+<svg xmlns="http://www.w3.org/2000/svg" font-family="ConsolasFallback,Consolas,monospace" width="985px" height="850px" font-size="14px">
 <style>
 @font-face {
 src: local('Consolas'), local('Consolas Bold');
@@ -9,128 +9,109 @@ font-display: swap;
 size-adjust: 109%;
 }
 .key {fill:#ffa657;} .value {fill:#a5d6ff;} .green {fill:#3fb950;}
-.red {fill:#f85149;} .cc {fill:#616e7f;} text,tspan {white-space:pre;}
+.red {fill:#f85149;} .cc {fill:#616e7f;} .white {fill:#c9d1d9;} text,tspan {white-space:pre;}
 </style>
 
-<rect x="1" y="1" width="983px" height="648px" fill="#0d1117" stroke="#30363d" stroke-width="1" rx="15"/>
+<rect x="1" y="1" width="983px" height="848px" fill="#0d1117" stroke="#30363d" stroke-width="1" rx="15"/>
 
-<text x="24" y="100" font-family="Menlo, Consolas, monospace" font-size="9" fill="#79c0ff" xml:space="preserve">
-
-<tspan x="24" dy="0">=***#########****+++**+++=+=++++***+++++++++++====</tspan>
-
-<tspan x="24" dy="13">=****#######***+=-==--.:-==-:::-+*********++++++++</tspan>
-
-<tspan x="24" dy="13">=*******##*#+=+-:-+--:.         .-++****++++++++++</tspan>
-
-<tspan x="24" dy="13">=**********+==+=-::..             :.:++++++****+++</tspan>
-
-<tspan x="24" dy="13">=*+*******==++=:..       ..:::.     .-+++++*****++</tspan>
-
-<tspan x="24" dy="13">+********=--:::-++=======++++++-.    -+**********+</tspan>
-
-<tspan x="24" dy="13">+*******+.:: ..=*#######*##****++:   :+++*****+*++</tspan>
-
-<tspan x="24" dy="13">+********+-  . =####********+==---:   +**********+</tspan>
-
-<tspan x="24" dy="13">*********=:  :+##*=::. .-+=:  ..::-.  +***********</tspan>
-
-<tspan x="24" dy="13">*********--..+%%*=--:. .=#*. ....:=-  +#*******##*</tspan>
-
-<tspan x="24" dy="13">*#######*=+=-*%%%#*===+*#%%*==--=++= :=#*******#**</tspan>
-
-<tspan x="24" dy="13">*##****#***+**%%%%%%#*#%%%%*****##*+:-=***********</tspan>
-
-<tspan x="24" dy="13">********#*=+##%###*+=*#=:---::===+++::+***********</tspan>
-
-<tspan x="24" dy="13">********#####*###+-:=*+=:...  ::::--.-+***********</tspan>
-
-<tspan x="24" dy="13">*********#%#+**+*+=...:==+++=-.  :-.:+************</tspan>
-
-<tspan x="24" dy="13">**************+==++-=++*****+=----. +*************</tspan>
-
-<tspan x="24" dy="13">******##*******-:-===+*+=:..:-=:.. -**************</tspan>
-
-<tspan x="24" dy="13">**************#+. ---=**+-..:--.  :**************+</tspan>
-
-<tspan x="24" dy="13">++*************#+.  .:--:.       .+##************+</tspan>
-
-<tspan x="24" dy="13">++++***********##+-..          .:-+**************+</tspan>
-
-<tspan x="24" dy="13">+++++++******+=##*+++=-.  ...::----::=+**********+</tspan>
-
-<tspan x="24" dy="13">++++++++++++=--###****=----:-------+:  .-+******#+</tspan>
-
-<tspan x="24" dy="13">*+++===-=----.*%###*+++=-------===-+*     :---==+=</tspan>
-
-<tspan x="24" dy="13">===---:-=::::.*%##**+++===========+#=      .:::::.</tspan>
-
-<tspan x="24" dy="13">---:.. :=::::.+##**++============*%#.     . ...::.</tspan>
-
+<text x="24" y="70" font-family="Menlo, Consolas, monospace" font-size="9.5" fill="#79c0ff" xml:space="preserve">
+<tspan x="24" dy="0">-*****######**####**##****###*#**+=***+++++++++++========--------:::</tspan>
+<tspan x="24" dy="12">-*****###########****#**===+*+====---=+++******************+++++++++</tspan>
+<tspan x="24" dy="12">-*****##############*+++=++++=--*+=+=:-++==**************+++++++++++</tspan>
+<tspan x="24" dy="12">-******###########***+==-=+=--::-**+*=:--:-++***********++++++++++++</tspan>
+<tspan x="24" dy="12">-******##########*=*+=-:=+--::   :-::::...:-=***********++++++++++++</tspan>
+<tspan x="24" dy="12">-******#########*+=+=-::++-=-.     .     ...:=+********+++++++++++++</tspan>
+<tspan x="24" dy="12">-*******#####**#*+=+=:.-*=.:--:.             -++*******+++++++++++++</tspan>
+<tspan x="24" dy="12">-**************#*=+++::-===- ...             .==-+*+++++++++**++++++</tspan>
+<tspan x="24" dy="12">-***************++++*=--::::.                 :-::+++++++++*****++++</tspan>
+<tspan x="24" dy="12">-**************+=--=+=:::..                   .: .=++++++++******+++</tspan>
+<tspan x="24" dy="12">=*************+-+=++=:. ..                     .. -++++++++******+++</tspan>
+<tspan x="24" dy="12">=**+*********+--+++=:.             ..::-:.       ..=+++++++*******++</tspan>
+<tspan x="24" dy="12">=**+*********=--+++-:.::. ........:--====-        :-+*************++</tspan>
+<tspan x="24" dy="12">=************=-----:::==--------====++++++-       :=+**************+</tspan>
+<tspan x="24" dy="12">+***********--=-. ..-+**+==+++++++++*++++++-      :=+**********+***+</tspan>
+<tspan x="24" dy="12">+***********:.=-  .:-*******************++++-     .+++*********++**+</tspan>
+<tspan x="24" dy="12">+*********#*..::..::-+**######***********++++-     -+++*******++++++</tspan>
+<tspan x="24" dy="12">+*********#*:::.   ..=*####%%##########***++==.    -++++++**+*****++</tspan>
+<tspan x="24" dy="12">+***********+=:     .=*##%%%%#########*****++=:    :+++***********++</tspan>
+<tspan x="24" dy="12">+************=:   . :*##%%##***********+==---=-    .+**************+</tspan>
+<tspan x="24" dy="12">+***********+-=. .:.+#%%#+=:..:-=++++=:      .-.   .****************</tspan>
+<tspan x="24" dy="12">+*****##***#+-:  .:-#%%*=:.     .-==-:.   .::.:-   :****************</tspan>
+<tspan x="24" dy="12">+*********#*+:.  :-*%%#+=---:....-==-.. .:-----=.  :****************</tspan>
+<tspan x="24" dy="12">**********#*=-:...=%%%#+=--=-.  .-*+-.  .:::::-+.  .************##**</tspan>
+<tspan x="24" dy="12">**********#*-.=:.:*%%#*-:-:     .=##=.  .    .-+:  .************###*</tspan>
+<tspan x="24" dy="12">*#***######**=-..:#%%%#**+=-::.:=*%%*-::-:::.-=+-  .*#**********###*</tspan>
+<tspan x="24" dy="12">*###*#######+==:.=#%%%%%#+=-::-+*#%%#+=-::::-=++=  .*#**********##**</tspan>
+<tspan x="24" dy="12">*###########-=++==*%%%%%#*+=+**##%%%%*+++===**++= ::=******+****##**</tspan>
+<tspan x="24" dy="12">*###****####=##**+*%%%%%%%%%%##%%%%%%#++*#####**+.-==***************</tspan>
+<tspan x="24" dy="12">*###*****##**#*+*+#%%%%%%%%%###%%%%%%*****#####*+.-==***************</tspan>
+<tspan x="24" dy="12">**********###+-:+**%%%%%%%##++#%%%##*+++*++******::-=***************</tspan>
+<tspan x="24" dy="12">**********##*+=-*##%#%%##**=-+*+::=+==:.:+==++*++:.-+***************</tspan>
+<tspan x="24" dy="12">***********##*+*%##%####*+=-+##+...:::..:==--===+:.=+*****##********</tspan>
+<tspan x="24" dy="12">***********###*###*####*+-:=*##*=..     .=+=:-===..=+*****###*******</tspan>
+<tspan x="24" dy="12">***********###%###+###*+=:-=+*+=-:.      .--::---..=+***************</tspan>
+<tspan x="24" dy="12">************#%%%%*+*#*#+----=++======-:.... .:--: .+****************</tspan>
+<tspan x="24" dy="12">**********#*#%%%#*+*****=-..:-:::------::.   :-:: -+****************</tspan>
+<tspan x="24" dy="12">*********#***###==**+++*+=.   :++******+=    :-...=*****************</tspan>
+<tspan x="24" dy="12">*************##*****+==+*+::-.-++*###*=--.:::--. =******************</tspan>
+<tspan x="24" dy="12">**************###*#+====*+==+****+++++++=-=---: .+******************</tspan>
+<tspan x="24" dy="12">******##*###******#*===-++==+*####****+====:--...+******************</tspan>
+<tspan x="24" dy="12">******#**##*********-=--====+***+=---------.::. :******************+</tspan>
+<tspan x="24" dy="12">*********#**********--:-==+-=**+=:     .-=-..:  =******************+</tspan>
+<tspan x="24" dy="12">*******************#+:..-=+--+*+=:    .:==-    .*******************+</tspan>
+<tspan x="24" dy="12">********************#:  :==--+*#*+=:..:===-    =*******************+</tspan>
+<tspan x="24" dy="12">*++*****************#+. .::-=++**++-:::::-.   .*#******************+</tspan>
+<tspan x="24" dy="12">+++*****************#*-  ...:====-::.   ..    -####****************+</tspan>
+<tspan x="24" dy="12">+++*****************##+:    ..:::.           .=####****************+</tspan>
+<tspan x="24" dy="12">+++*****************##*=.  ..  . .          .:=********************+</tspan>
+<tspan x="24" dy="12">++++****************##*+-.                 .:-=********************=</tspan>
+<tspan x="24" dy="12">++++++**+************%#*+=:.              .:---********************=</tspan>
+<tspan x="24" dy="12">+++++++++************%#*+===:..         .::-----=******************=</tspan>
+<tspan x="24" dy="12">+++++++++**********=+%#*++**+=-:.   ...::------: .=****************=</tspan>
+<tspan x="24" dy="12">+++++++++********+=--%#****##*=--::::::--------=:  .=**************=</tspan>
+<tspan x="24" dy="12">+++++++********++=-.+%##******+=----::---------=*.   .=************=</tspan>
+<tspan x="24" dy="12">*++++****++=++====::%%##*****+=-----::-------=--*+     -+**********=</tspan>
+<tspan x="24" dy="12">*****+++======-==-.=%####**+**+=------------==--+#.     :==+++*****-</tspan>
+<tspan x="24" dy="12">**+++====--=-----: +%#####*++++==---------======*#.      ::::--==+*-</tspan>
+<tspan x="24" dy="12">+++===-----=---::-.+%%###**++*++====--=--=======#*.      ..:::::::-:</tspan>
+<tspan x="24" dy="12">+===-----:-=::::::.+%%###**+++++===============+#*       ..:--:::::.</tspan>
+<tspan x="24" dy="12">====-=--::-=::-:::.=%%###**++++================#%+       . .:::::::.</tspan>
+<tspan x="24" dy="12">==-=--:.::-=::-:::.+#%##***+++===-============*#%-          .::::::.</tspan>
+<tspan x="24" dy="12">-----:.. .-=-:-:::.=####***+++===============*#%#.       .  ....:::.</tspan>
+<tspan x="24" dy="12">.:....   .:-:.::...:#*****++==============--+%#%+       ...  ...:::.</tspan>
 </text>
-
 
 <!-- Divider -->
-<line x1="430" y1="55" x2="430" y2="625" stroke="#30363d"/>
+<line x1="430" y1="55" x2="430" y2="825" stroke="#30363d"/>
 
 <!-- Right terminal -->
-<text x="460" y="82" font-size="16" class="white">
-  <tspan class="green">$ whoami</tspan>
-</text>
-<text x="460" y="108" font-size="14">
-  <tspan class="cc">. </tspan><tspan class="key">Name</tspan><tspan class="cc"> ................. </tspan><tspan class="value">Tharun Kumar Pusa</tspan>
-</text>
-<text x="460" y="130" font-size="14">
-  <tspan class="cc">. </tspan><tspan class="key">Role</tspan><tspan class="cc"> ................. </tspan><tspan class="value">Senior Software Engineer</tspan>
-</text>
-<text x="460" y="152" font-size="14">
-  <tspan class="cc">. </tspan><tspan class="key">Location</tspan><tspan class="cc"> ............. </tspan><tspan class="value">Hyderabad, India</tspan>
-</text>
-
-<text x="460" y="184" font-size="16" class="white">
-  <tspan class="green">$ neofetch --profile</tspan>
-</text>
-<text x="460" y="210" font-size="14">
-  <tspan class="cc">. </tspan><tspan class="key">Specialty</tspan><tspan class="cc"> ............. </tspan><tspan class="value">Backend Engineering</tspan>
-</text>
-<text x="460" y="232" font-size="14">
-  <tspan class="cc">. </tspan><tspan class="key">Architecture</tspan><tspan class="cc"> .......... </tspan><tspan class="value">Microservices</tspan>
-</text>
-<text x="460" y="254" font-size="14">
-  <tspan class="cc">. </tspan><tspan class="key">Cloud</tspan><tspan class="cc"> ................ </tspan><tspan class="value">Google Cloud Platform</tspan>
-</text>
-
-<text x="460" y="286" font-size="16" class="white">
-  <tspan class="green">$ skills --list</tspan>
-</text>
-<text x="460" y="312" font-size="14">
-  <tspan class="cc">. </tspan><tspan class="key">Languages</tspan><tspan class="cc"> ............ </tspan><tspan class="value">Java · Python · Dart · SQL</tspan>
-</text>
-<text x="460" y="334" font-size="14">
-  <tspan class="cc">. </tspan><tspan class="key">Backend</tspan><tspan class="cc"> .............. </tspan><tspan class="value">Spring · Spring Boot · Hibernate</tspan>
-</text>
-<text x="460" y="356" font-size="14">
-  <tspan class="cc">. </tspan><tspan class="key">APIs</tspan><tspan class="cc"> ................ </tspan><tspan class="value">REST APIs · Microservices</tspan>
-</text>
-<text x="460" y="378" font-size="14">
-  <tspan class="cc">. </tspan><tspan class="key">GCP</tspan><tspan class="cc"> ................. </tspan><tspan class="value">Cloud Functions · Pub/Sub · Cloud SQL</tspan>
-</text>
-<text x="460" y="400" font-size="14">
-  <tspan class="cc">. </tspan><tspan class="key">Data</tspan><tspan class="cc"> ................ </tspan><tspan class="value">MySQL · MongoDB · BigQuery</tspan>
-</text>
-<text x="460" y="422" font-size="14">
-  <tspan class="cc">. </tspan><tspan class="key">DevOps</tspan><tspan class="cc"> .............. </tspan><tspan class="value">Jenkins · Docker · Git</tspan>
-</text>
-<text x="460" y="444" font-size="14">
-  <tspan class="cc">. </tspan><tspan class="key">AI / Automation</tspan><tspan class="cc"> .... </tspan><tspan class="value">Document AI · n8n · AI Agents</tspan>
-</text>
-
-<text x="460" y="478" font-size="16" class="white">
-  <tspan class="green">$ contact</tspan>
-</text>
-<text x="460" y="504" font-size="13">
-  <tspan class="key">email</tspan><tspan class="cc"> ......... </tspan><tspan class="value">tharunkumarpusa1997@gmail.com</tspan>
-</text>
-<text x="460" y="525" font-size="13">
-  <tspan class="key">linkedin</tspan><tspan class="cc"> ...... </tspan><tspan class="value">Tharunkumarpusa</tspan>
-</text>
+<text x="460" y="82" font-size="16" class="white"><tspan class="green">$ whoami</tspan></text>
+<text x="460" y="108" font-size="14"><tspan class="cc">. </tspan><tspan class="key">Name</tspan><tspan class="cc"> ................. </tspan><tspan class="value">Tharun Kumar Pusa</tspan></text>
+<text x="460" y="130" font-size="14"><tspan class="cc">. </tspan><tspan class="key">Role</tspan><tspan class="cc"> ................. </tspan><tspan class="value">Senior Software Engineer</tspan></text>
+<text x="460" y="152" font-size="14"><tspan class="cc">. </tspan><tspan class="key">Location</tspan><tspan class="cc"> ............. </tspan><tspan class="value">Hyderabad, India</tspan></text>
+<text x="460" y="188" font-size="16" class="white"><tspan class="green">$ ps aux | grep current</tspan></text>
+<text x="460" y="214" font-size="14"><tspan class="cc">. </tspan><tspan class="key">Building</tspan><tspan class="cc"> ............. </tspan><tspan class="value">AI-powered image verification (n8n + Bedrock)</tspan></text>
+<text x="460" y="236" font-size="14"><tspan class="cc">. </tspan><tspan class="key">Exploring</tspan><tspan class="cc"> ............ </tspan><tspan class="value">AI Agents, LLM-driven workflow automation</tspan></text>
+<text x="460" y="272" font-size="16" class="white"><tspan class="green">$ skills --list</tspan></text>
+<text x="460" y="298" font-size="14"><tspan class="cc">. </tspan><tspan class="key">Languages</tspan><tspan class="cc"> ............ </tspan><tspan class="value">Java · Python · Dart · SQL</tspan></text>
+<text x="460" y="320" font-size="14"><tspan class="cc">. </tspan><tspan class="key">Backend</tspan><tspan class="cc"> .............. </tspan><tspan class="value">Spring · Spring Boot · Hibernate</tspan></text>
+<text x="460" y="342" font-size="14"><tspan class="cc">. </tspan><tspan class="key">APIs</tspan><tspan class="cc"> ................ </tspan><tspan class="value">REST APIs · Microservices</tspan></text>
+<text x="460" y="364" font-size="14"><tspan class="cc">. </tspan><tspan class="key">GCP</tspan><tspan class="cc"> ................. </tspan><tspan class="value">Cloud Functions · Pub/Sub · Cloud SQL</tspan></text>
+<text x="460" y="386" font-size="14"><tspan class="cc">. </tspan><tspan class="key">Data</tspan><tspan class="cc"> ................ </tspan><tspan class="value">MySQL · MongoDB · BigQuery</tspan></text>
+<text x="460" y="408" font-size="14"><tspan class="cc">. </tspan><tspan class="key">DevOps</tspan><tspan class="cc"> .............. </tspan><tspan class="value">Jenkins · Docker · Git</tspan></text>
+<text x="460" y="430" font-size="14"><tspan class="cc">. </tspan><tspan class="key">AI / Automation</tspan><tspan class="cc"> .... </tspan><tspan class="value">Document AI · n8n · AI Agents</tspan></text>
+<text x="460" y="466" font-size="16" class="white"><tspan class="green">$ git log --oneline</tspan></text>
+<text x="460" y="492" font-size="13"><tspan class="value">a1b2c3d</tspan> <tspan class="cc">(2023–Present)</tspan> Senior Software Engineer @ GoApptiv</text>
+<text x="460" y="512" font-size="13"><tspan class="value">e4f5g6h</tspan> <tspan class="cc">(2020–2023)</tspan> Software Engineer @ GoApptiv</text>
+<text x="460" y="532" font-size="13"><tspan class="value">h7i8j9k</tspan> <tspan class="cc">(2019–2020)</tspan> Software Developer @ GoApptiv</text>
+<text x="460" y="552" font-size="13"><tspan class="value">l0m1n2o</tspan> <tspan class="cc">(2018–2019)</tspan> App Developer @ DBS Asia Hub 2</text>
+<text x="460" y="572" font-size="13"><tspan class="value">p3q4r5s</tspan> <tspan class="cc">(2018)</tspan> Intern @ ADTRAN Networks India</text>
+<text x="460" y="606" font-size="16" class="white"><tspan class="green">$ cat highlights.md</tspan></text>
+<text x="460" y="632" font-size="13"><tspan class="key">▸</tspan> Cut image verification turnaround by ~99% (5 days → 2 min)</text>
+<text x="460" y="652" font-size="13"><tspan class="key">▸</tspan> Automated invoice processing, cutting turnaround by ~99.7%</text>
+<text x="460" y="672" font-size="13"><tspan class="key">▸</tspan> Drove 3X sales growth via a cross-platform Flutter app launch</text>
+<text x="460" y="692" font-size="13"><tspan class="key">▸</tspan> Enabled 50K+ orders across 6L+ retailers, 5K+ distributors</text>
+<text x="460" y="726" font-size="16" class="white"><tspan class="green">$ contact</tspan></text>
+<text x="460" y="752" font-size="13"><tspan class="key">email</tspan><tspan class="cc"> ......... </tspan><tspan class="value">tharunkumarpusa1997@gmail.com</tspan></text>
+<text x="460" y="772" font-size="13"><tspan class="key">linkedin</tspan><tspan class="cc"> ...... </tspan><tspan class="value">Tharunkumarpusa</tspan></text>
 </svg>
