@@ -101,17 +101,12 @@ size-adjust: 109%;
 <text x="460" y="408" font-size="14"><tspan class="cc">. </tspan><tspan class="key">DevOps</tspan><tspan class="cc"> .............. </tspan><tspan class="value">Jenkins · Docker · Git</tspan></text>
 <text x="460" y="430" font-size="14"><tspan class="cc">. </tspan><tspan class="key">AI / Automation</tspan><tspan class="cc"> .... </tspan><tspan class="value">Document AI · n8n · AI Agents</tspan></text>
 <text x="460" y="466" font-size="16" class="white"><tspan class="green">$ git log --oneline</tspan></text>
-<text x="460" y="492" font-size="13"><tspan class="value">a1b2c3d</tspan> <tspan class="cc">(2023–Present)</tspan> Senior Software Engineer @ GoApptiv</text>
-<text x="460" y="512" font-size="13"><tspan class="value">e4f5g6h</tspan> <tspan class="cc">(2020–2023)</tspan> Software Engineer @ GoApptiv</text>
-<text x="460" y="532" font-size="13"><tspan class="value">h7i8j9k</tspan> <tspan class="cc">(2019–2020)</tspan> Software Developer @ GoApptiv</text>
-<text x="460" y="552" font-size="13"><tspan class="value">l0m1n2o</tspan> <tspan class="cc">(2018–2019)</tspan> App Developer @ DBS Asia Hub 2</text>
-<text x="460" y="572" font-size="13"><tspan class="value">p3q4r5s</tspan> <tspan class="cc">(2018)</tspan> Intern @ ADTRAN Networks India</text>
-<text x="460" y="606" font-size="16" class="white"><tspan class="green">$ cat highlights.md</tspan></text>
-<text x="460" y="632" font-size="13"><tspan class="key">▸</tspan> Cut image verification turnaround by ~99% (5 days → 2 min)</text>
-<text x="460" y="652" font-size="13"><tspan class="key">▸</tspan> Automated invoice processing, cutting turnaround by ~99.7%</text>
-<text x="460" y="672" font-size="13"><tspan class="key">▸</tspan> Drove 3X sales growth via a cross-platform Flutter app launch</text>
-<text x="460" y="692" font-size="13"><tspan class="key">▸</tspan> Enabled 50K+ orders across 6L+ retailers, 5K+ distributors</text>
-<text x="460" y="726" font-size="16" class="white"><tspan class="green">$ contact</tspan></text>
-<text x="460" y="752" font-size="13"><tspan class="key">email</tspan><tspan class="cc"> ......... </tspan><tspan class="value">tharunkumarpusa1997@gmail.com</tspan></text>
-<text x="460" y="772" font-size="13"><tspan class="key">linkedin</tspan><tspan class="cc"> ...... </tspan><tspan class="value">Tharunkumarpusa</tspan></text>
+<text x="460" y="492" font-size="13"><tspan class="value">a1b2c3d</tspan> <tspan class="cc">(2023–Present)</tspan><tspan class="value">Senior Software Engineer @ GoApptiv</tspan></text>
+<text x="460" y="512" font-size="13"><tspan class="value">e4f5g6h</tspan> <tspan class="cc">(2020–2023)</tspan><tspan class="value"> Software Engineer @ GoApptiv</tspan></text>
+<text x="460" y="532" font-size="13"><tspan class="value">h7i8j9k</tspan> <tspan class="cc">(2019–2020)</tspan><tspan class="value"> Software Developer @ GoApptiv</tspan></text>
+<text x="460" y="552" font-size="13"><tspan class="value">l0m1n2o</tspan> <tspan class="cc">(2018–2019)</tspan><tspan class="value"> App Developer @ DBS Asia Hub 2</tspan></text>
+<text x="460" y="572" font-size="13"><tspan class="value">p3q4r5s</tspan> <tspan class="cc">(2018)</tspan><tspan class="value"> Intern @ ADTRAN Networks India</tspan></text>
+<text x="460" y="606" font-size="16" class="white"><tspan class="green">$ contact</tspan></text>
+<text x="460" y="632" font-size="13"><tspan class="key">email</tspan><tspan class="cc"> ......... </tspan><tspan class="value">tharunkumarpusa1997@gmail.com</tspan></text>
+<text x="460" y="652" font-size="13"><tspan class="key">linkedin</tspan><tspan class="cc"> ...... </tspan><tspan class="value">Tharunkumarpusa</tspan></text>
 </svg>
